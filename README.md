@@ -24,6 +24,32 @@ Original photos live in `public/images/gallery`. `npm run dev` and `npm run buil
 
 After adding or replacing photos while the development server is running, run `npm run prepare:gallery` and refresh the gallery. Unchanged photos are reused. The display order is configured in `app/gallery/page.tsx`.
 
+## Security headers
+
+`next.config.ts` adds CSP, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy` to pages, static files and 404 responses. Static prerendering remains enabled. HSTS is supplied by Vercel; its existing policy is not overridden here. A standalone `output: 'export'` deployment would need equivalent header rules on its host instead.
+
+CSP is enforced by default. It permits the site's own assets, cdnjs styles/fonts, image previews, and native form submissions to Web3Forms including its success redirects. Regular links to Reservio and social networks continue to work. Camera, microphone, geolocation, object embeds and framing are disabled.
+
+The baseline policy permits inline scripts required by the current static Next.js build and inline styles used by the UI. This limits its protection against injected inline JavaScript; strict hash-based CSP is a separate improvement. `unsafe-eval` and WebSocket allowances are included only in development, and HTTPS upgrading only in production.
+
+To inspect CSP violations without blocking resources, build and start in report-only mode:
+
+```bash
+CSP_REPORT_ONLY=true npm run build
+CSP_REPORT_ONLY=true npm run start
+```
+
+Inspect the browser console while navigating and using the site. No remote report collection endpoint is configured. To enforce CSP again, unset `CSP_REPORT_ONLY`, rebuild and restart; changing the variable after a production build does not rewrite its generated header rules.
+
+Check an enforced production server or deployment with:
+
+```bash
+npm run check:security -- http://localhost:3000
+npm run check:security -- https://www.realbrandink.com
+```
+
+Append `--report-only` when checking a report-only build, or `--development` when checking `npm run dev`. The check only fetches pages and a static file; it never submits the contact form. Local changes affect the public site's scan only after deployment.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More

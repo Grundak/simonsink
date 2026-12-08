@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "check:security": "node scripts/check-security-headers.mjs",
     "prepare:gallery": "node scripts/prepare-gallery.mjs",
     "predev": "npm run prepare:gallery",
     "dev": "next dev --turbopack",
