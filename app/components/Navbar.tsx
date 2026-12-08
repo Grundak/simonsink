@@ -63,7 +63,7 @@ export default function Navbar() {
   }, [menuOpen]);
 
   return (
-    <nav aria-label="Main navigation" className="relative grid w-full grid-cols-[1fr_auto_1fr] items-center gap-2 bg-white p-4 text-black uppercase lg:grid-cols-[auto_1fr_auto] lg:gap-6 dark:bg-black dark:text-white">
+    <nav aria-label="Main navigation" className="relative grid w-full grid-cols-[1fr_auto_1fr] items-center gap-2 bg-white p-4 text-black uppercase lg:gap-6 dark:bg-black dark:text-white">
         <Link
           href="/"
           className="justify-self-start whitespace-nowrap text-sm hover:text-gray-400 sm:text-xl xl:text-2xl"
@@ -160,9 +160,9 @@ export default function Navbar() {
           aria-label="Toggle language"
         >
           {lang === "EN" ? (
-            <span className="font-bold text-xs">CS</span>
+            <span className="font-bold text-base">CS</span>
           ) : (
-            <span className="font-bold text-xs">EN</span>
+            <span className="font-bold text-base">EN</span>
           )}
         </button>
       </div>

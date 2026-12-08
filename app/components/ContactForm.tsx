@@ -79,7 +79,7 @@ export default function ContactForm() {
         />
         <button
           type="submit"
-          className="inline-flex min-h-11 shrink-0 items-center justify-center gap-3 rounded-full bg-black px-6 py-3 font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+          className="inline-flex min-h-11 shrink-0 items-center justify-center gap-3 rounded-full bg-black px-6 py-3 text-base font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
         >
           {labels[lang].send}
         </button>
@@ -112,7 +112,7 @@ export default function ContactForm() {
             <div className="mt-12 flex justify-center">
         <Link
           href="/about"
-          className="inline-flex min-h-11 shrink-0 items-center gap-3 rounded-full bg-black px-6 py-3 font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+          className="inline-flex min-h-11 shrink-0 items-center gap-3 rounded-full bg-black px-6 py-3 text-base font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
           aria-label={lang === "EN" ? "About me" : "O mně"}
         >
           {lang === "EN" ? "About me" : "O mně"}

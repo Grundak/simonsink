@@ -110,7 +110,7 @@ export default function Gallery({
             <div className="mt-12 flex justify-center">
         <Link
           href="/contact"
-          className="inline-flex items-center px-6 py-3 rounded-full bg-black text-white dark:bg-white dark:text-black text-xl font-semibold shadow hover:bg-gray-700 dark:hover:bg-gray-200 transition"
+          className="inline-flex items-center px-6 py-3 rounded-full bg-black text-white dark:bg-white dark:text-black text-base font-semibold shadow hover:bg-gray-700 dark:hover:bg-gray-200 transition"
           aria-label="Přejít na kontakt"
         >
           {lang === "EN" ? "Contact" : "Kontakt"}

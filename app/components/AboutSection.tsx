@@ -61,17 +61,17 @@ export default function AboutSection() {
               <p key={index}>{text}</p>
             ))}
           </div>
-          <div className="mt-8 flex justify-start sm:mt-10">
-            <Link
-              href="/tattoo-guide"
-              className="inline-flex min-h-11 shrink-0 items-center gap-3 rounded-full bg-black px-6 py-3 font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
-              aria-label={lang === "EN" ? "Go to Tattoo Guide" : "Přejít na Tattoo Guide"}
-            >
-              Tattoo Guide
-              <span aria-hidden="true">→</span>
-            </Link>
-          </div>
         </div>
+      </div>
+      <div className="mt-8 flex justify-center sm:mt-10">
+        <Link
+          href="/tattoo-guide"
+          className="inline-flex min-h-11 shrink-0 items-center gap-3 rounded-full bg-black px-6 py-3 text-base font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+          aria-label={lang === "EN" ? "Go to Tattoo Guide" : "Přejít na Tattoo Guide"}
+        >
+          Tattoo Guide
+          <span aria-hidden="true">→</span>
+        </Link>
       </div>
     </motion.main>
   );

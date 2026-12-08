@@ -120,23 +120,25 @@ export default function TattooGuide() {
               </div>
             </section>
           ))}
-
-          <div className="flex flex-col items-start gap-6 pt-2 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="text-2xl font-semibold">{text.questions}</p>
-              <p className="mt-2 text-neutral-600 dark:text-neutral-400">{text.help}</p>
-            </div>
-            <Link
-              href="/contact"
-              className="inline-flex min-h-11 shrink-0 items-center gap-3 rounded-full bg-black px-6 py-3 font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
-            >
-              {text.contact} <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-          <a href="#guide-top" className="mt-10 inline-flex min-h-11 items-center gap-2 text-sm text-neutral-500 underline underline-offset-4 hover:text-black dark:text-neutral-400 dark:hover:text-white">
-            {text.top} <span aria-hidden="true">↑</span>
-          </a>
         </article>
+      </div>
+
+      <div className="mt-10 flex flex-col items-center gap-6 pt-2 text-center sm:mt-14">
+        <div>
+          <p className="text-2xl font-semibold">{text.questions}</p>
+          <p className="mt-2 text-neutral-600 dark:text-neutral-400">{text.help}</p>
+        </div>
+        <Link
+          href="/contact"
+          className="inline-flex min-h-11 shrink-0 items-center gap-3 rounded-full bg-black px-6 py-3 text-base font-semibold text-white transition hover:bg-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-4 dark:bg-white dark:text-black dark:hover:bg-neutral-200"
+        >
+          {text.contact} <span aria-hidden="true">→</span>
+        </Link>
+      </div>
+      <div className="flex justify-center">
+        <a href="#guide-top" className="mt-10 inline-flex min-h-11 items-center gap-2 text-sm text-neutral-500 underline underline-offset-4 hover:text-black dark:text-neutral-400 dark:hover:text-white">
+          {text.top} <span aria-hidden="true">↑</span>
+        </a>
       </div>
     </motion.main>
   );
